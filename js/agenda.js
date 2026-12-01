@@ -280,10 +280,6 @@ window.getEventosAgrupados = getEventosAgrupados;
 
 function atualizarContadoresGaleria() {
   const total = GALERIA.length;
-  const countBuzz = GALERIA.filter((i) => i.categoria === 'buzz').length;
-  const countPortal = GALERIA.filter((i) => i.categoria === 'portal').length;
-  const countUnicorn = GALERIA.filter((i) => i.categoria === 'unicorn').length;
-  const countAmore = GALERIA.filter((i) => i.categoria === 'amore').length;
   const eventos = getEventosAgrupados();
 
   const setTxt = (id, val) => {
@@ -294,10 +290,13 @@ function atualizarContadoresGaleria() {
   setTxt('agenda-subnav-galeria-count', total);
   setTxt('galeria-count-todas', total);
   setTxt('galeria-count-eventos', eventos.length);
-  setTxt('galeria-subcount-buzz', countBuzz);
-  setTxt('galeria-subcount-portal', countPortal);
-  setTxt('galeria-subcount-unicorn', countUnicorn);
-  setTxt('galeria-subcount-amore', countAmore);
+
+  document.querySelectorAll('.galeria-evento-filtro-btn').forEach((btn) => {
+    const cat = btn.dataset.eventoFiltro;
+    if (!cat) return;
+    const count = GALERIA.filter((i) => i.categoria === cat).length;
+    setTxt(`galeria-subcount-${cat}`, count);
+  });
 
   document.querySelectorAll('.galeria-total-count').forEach((el) => {
     el.textContent = String(total);

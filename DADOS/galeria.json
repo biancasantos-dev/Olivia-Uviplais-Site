@@ -238,5 +238,77 @@
     "credito": null,
     "creditoUrl": null,
     "orientacao": "portrait"
+  },
+  {
+    "id": "romcon-1",
+    "arquivo": "GALERIA/ROMCON/ROMCON 2027.webp",
+    "categoria": "romcon",
+    "categoriaLabel": "RomCon",
+    "colecao": "RomCon · Rio de Janeiro",
+    "titulo": "RomCon | Convenção de Literatura Romântica - Rio de Janeiro 2026",
+    "desc": "",
+    "credito": null,
+    "creditoUrl": null,
+    "orientacao": "portrait"
+  },
+  {
+    "id": "romcon-2",
+    "arquivo": "GALERIA/ROMCON/ROMCON 2027 - 2.webp",
+    "categoria": "romcon",
+    "categoriaLabel": "RomCon",
+    "colecao": "RomCon · Rio de Janeiro",
+    "titulo": "RomCon | Convenção de Literatura Romântica - Rio de Janeiro 2026",
+    "desc": "",
+    "credito": null,
+    "creditoUrl": null,
+    "orientacao": "portrait"
+  },
+  {
+    "id": "romcon-3",
+    "arquivo": "GALERIA/ROMCON/ROMCON 2027 - 3.webp",
+    "categoria": "romcon",
+    "categoriaLabel": "RomCon",
+    "colecao": "RomCon · Rio de Janeiro",
+    "titulo": "RomCon | Convenção de Literatura Romântica - Rio de Janeiro 2026",
+    "desc": "",
+    "credito": null,
+    "creditoUrl": null,
+    "orientacao": "landscape"
+  },
+  {
+    "id": "romcon-4",
+    "arquivo": "GALERIA/ROMCON/ROMCON 2027 - 4.webp",
+    "categoria": "romcon",
+    "categoriaLabel": "RomCon",
+    "colecao": "RomCon · Rio de Janeiro",
+    "titulo": "RomCon | Convenção de Literatura Romântica - Rio de Janeiro 2026",
+    "desc": "",
+    "credito": null,
+    "creditoUrl": null,
+    "orientacao": "landscape"
+  },
+  {
+    "id": "romcon-5",
+    "arquivo": "GALERIA/ROMCON/ROMCON 2027 - 5.webp",
+    "categoria": "romcon",
+    "categoriaLabel": "RomCon",
+    "colecao": "RomCon · Rio de Janeiro",
+    "titulo": "RomCon | Convenção de Literatura Romântica - Rio de Janeiro 2026",
+    "desc": "",
+    "credito": null,
+    "creditoUrl": null,
+    "orientacao": "portrait"
+  },
+  {
+    "id": "romcon-6",
+    "arquivo": "GALERIA/ROMCON/ROMCON 2027 - 6.webp",
+    "categoria": "romcon",
+    "categoriaLabel": "RomCon",
+    "colecao": "RomCon · Rio de Janeiro",
+    "titulo": "RomCon | Convenção de Literatura Romântica - Rio de Janeiro 2026",
+    "desc": "",
+    "credito": null,
+    "creditoUrl": null,
+    "orientacao": "portrait"
   }
 ]
