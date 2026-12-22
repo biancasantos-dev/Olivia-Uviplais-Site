@@ -290,6 +290,15 @@ function openModal(book) {
   const selo = modal.querySelector('.modal-selo-top1');
   if (selo) selo.hidden = !book.topAmazon;
 
+  const selosExtras = modal.querySelector('.modal-selos-extras');
+  if (selosExtras) {
+    selosExtras.innerHTML = Array.isArray(book.selos) && book.selos.length
+      ? book.selos
+          .map((texto) => `<span class="modal-selo-extra">⭐ ${window.escapeHTML(texto)}</span>`)
+          .join('')
+      : '';
+  }
+
   const hasIlustracoes = Array.isArray(book.ilustracoes) && book.ilustracoes.length > 0;
   currentBookIlustracoes = hasIlustracoes ? [...book.ilustracoes] : [];
   currentBookIlustracaoIndex = 0;
